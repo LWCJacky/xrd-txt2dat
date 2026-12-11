@@ -1,0 +1,5 @@
+*.exe
+*.res
+*.o
+__pycache__/
+.DS_Store
